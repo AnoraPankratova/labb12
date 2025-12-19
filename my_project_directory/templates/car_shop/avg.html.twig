@@ -1,0 +1,17 @@
+<table>
+    <thead>
+      <tr>
+        <th>сумма</th>
+        <th>имя</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for order in orders %}
+      <tr>
+          <td>{{order.avg}}</td>
+          <td>{{order.name}}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>>
+  <a href="{{path("carsif")}}">Список количества заказов</a>
